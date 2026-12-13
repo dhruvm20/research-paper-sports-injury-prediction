@@ -4,7 +4,7 @@ Dhruv Mutatkar · August 2026
 
 A short research paper testing whether free AI chatbots (Claude, Gemini and DeepSeek) can classify athletes as high or low injury risk from tabular data, with no task-specific training.
 
-📄 [Read the paper](AI%20Sports%20Injury%20Prediction%20Dhruv%20M.docx)
+📄 [Read the paper](AI%20Sports%20Injury%20Prediction%20Dhruv%20M.pdf)
 
 ## Results
 
