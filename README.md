@@ -17,9 +17,6 @@ A short research paper testing whether free AI chatbots (Claude, Gemini and Deep
 
 All three models clearly beat the baseline. However, the dataset is synthetic and its labels came from a formula based on the same features, so this shows the models can recover that formula, not that they can predict real injuries.
 
-## Dataset
-
-[SIRP-600: Sports Injury Risk Prediction Dataset](https://www.kaggle.com/datasets/yuanchunhong/sirp-600-sports-injury-risk-prediction-dataset) on Kaggle: 600 synthetic athletes, 15 features, binary risk label.
 
 ## Method
 
